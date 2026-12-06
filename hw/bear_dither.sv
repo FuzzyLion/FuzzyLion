@@ -1,4 +1,4 @@
-// Atkinson dithering in hardware: one 8-bit grey pixel in per clock, in raster order, and one
+// Atkinson dithering in hardware: one 8-bit grey pixel in per clock, in raster order, and one1
 // black-or-white pixel out a clock later. Each pixel passes 1/8 of its error to six neighbours and
 // drops the other 2/8, which keeps highlights and shadows clean (the look of the first Macintosh):
 //
